@@ -47,12 +47,12 @@ func main() {
 		return numbers[keys[i]] > numbers[keys[j]]
 	})
 
-	n1, err := strconv.Atoi(keys[0])
-	check(err)
-	n2, err := strconv.Atoi(keys[1])
-	check(err)
-	n3, err := strconv.Atoi(keys[2])
-	check(err)
+	values := make([]int, 3)
+	for i := range values {
+		value, err := strconv.Atoi(keys[len(keys)-i-1])
+		check(err)
+		values[i] = value
+	}
 
-	fmt.Println(n1 * n2 * n3)
+	fmt.Println(values[0] * values[1] * values[2])
 }

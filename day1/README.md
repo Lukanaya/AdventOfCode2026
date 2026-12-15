@@ -4,6 +4,9 @@ The first day's challenge gives us a list of IDs represented by numbers, the goa
 Ok, so now I gotta somehow sort this map and get the first 3 numbers.
 Ok, I "figured" it out, you can get the keys into an array, sort that array by the amount of each number and boom, you're gucci.
 
+Part two is simple, instead of the 3 most used, we used the 3 least. We already have a sorted array, so it's just editing the code.
+I also wanted to make it a bit more clean by changing how we get the values by making a for loop.
+
 
 Run with
 ```
